@@ -1,0 +1,93 @@
+
+   
+    h1{
+        color: rgb(22, 6, 98);
+        font-size: 30px;
+        background-color: bisque ;
+        /* display: inline; */
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+
+    div{
+        background-color: rgb(125, 244, 255);
+        width: 100%;
+        height: 50%;
+    }
+
+/* Aplicando estilos na classe */
+    .caixa01{
+        width: 210px;
+        height: 200px;
+        background-color: rgb(17, 31, 112);
+        color: antiquewhite;
+        text-align: center;
+    }
+
+    .caixa02{
+        width: 210px;
+        height: 200px;
+        background-color: blue;
+        color: antiquewhite;
+        text-align: center;
+    }
+
+    .caixa03{
+        width: 210px;
+        height: 200px;
+        background-color: aqua;
+        text-align: center;
+    }
+
+    .texto01{
+        font-weight: bold;
+        width: 200;
+        height: 200;
+        text-align: center;
+        background-color: rgb(35, 35, 133);
+    }
+
+
+    .texto02{
+        width: 200;
+        height: 200;
+        background-color: rgb(20, 20, 172);
+        text-align: center;
+    }
+    
+    .texto03{
+        width: 200;
+        height: 200;
+        background-color: rgb(11, 201, 201);
+        text-align: center;
+    }
+
+*{
+    margin: 0;
+    padding: 0;
+}
+    
+    header{
+        width: 100%;
+        height: 20%;
+
+    }
+
+main{
+    background-color: rgb(35, 82, 224);
+
+}
+footer{
+    background-color: aquamarine;
+    width: 100%;
+    height: 20%;
+    color: blue;
+}
+span{
+    background-color: rgb(28, 176, 166);
+    color: rgb(0, 0, 0);
+    
+}
+
+

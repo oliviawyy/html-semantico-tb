@@ -1,0 +1,59 @@
+        .box-content-box {
+
+            /*largura e altura da caixa*/
+            width: 200px;
+            height: 100px;
+
+            /*margens internas da caixa*/
+            padding: 20px;
+
+            /*borda da caixa*/
+            border: 7px solid rgb(20, 20, 90);
+            
+            /*espaço dentro da caixa*/
+            box-sizing: content-box;
+            background-color: aquamarine;
+            
+        }
+
+        .box-border-box {
+            width: 200px;
+            height: 200px;
+            padding: 20px;
+            border: 7px solid rgb(20, 20, 90);
+            box-sizing: border-box;
+            background-color: rgb(15, 105, 130);
+            margin-left: 254px;
+            border-radius: 50%;
+            
+        }
+
+
+    .container{
+        box-sizing: content-box;
+
+    }
+
+    .box-inherit{
+            width: 200px;
+            height: 100px;
+            padding: 20px;
+            border: 7px solid rgb(20, 20, 90);
+            box-sizing: inherit;
+            background-color: rgb(127, 185, 255);
+            
+    }
+
+    .p-right{
+         margin-left: 50%;
+        margin-right: 25px;
+       
+        background-color: aquamarine;
+    }
+
+    .p-left{
+         margin-right: 50%;
+        margin-left: 15px;
+       
+        background-color: aquamarine;
+    }
