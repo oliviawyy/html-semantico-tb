@@ -1,0 +1,99 @@
+.container-header{
+        background-color: blue;
+        text-align: center;
+        color: rgb(255, 255, 255);
+        font-family: Helvetica, sans-serif;
+        font-size: 25px;
+        width: 100vw;
+        height: 10vh;
+        
+}
+
+.container-header_menu{
+    width: 100%;
+    font-size: 20px;
+    margin-top: 15px;
+        
+}
+
+
+.container-header_menu a {
+    color: rgb(0, 0, 0);
+    margin: 5px;
+    text-decoration: none;
+    height: 37px;
+    width: 150px;
+    background-color: cornflowerblue;
+    display: inline-block;
+    text-align: center;
+    margin-top: 2px;
+}
+
+
+.container-header_menu a span{
+    margin: 11px auto;
+    display: inline-block;
+    
+    
+}
+
+/* Estilos para o container principal */
+.main-container{
+    padding: 30px;
+    width: 100vw;
+    height: 80vh;
+    background-color: cyan;
+
+}
+
+.container-footer{
+    width: 100%;
+    height: 10vh;
+    background-color: blue;
+    padding: 10px;
+     display: flex;
+}
+
+
+.container-footer span{
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+
+.sec-left{
+    width: 20%;
+    height: 100%;
+    background-color: rgb(62, 82, 237);
+    display: flex;
+    /* alinhar na horizontal */
+    justify-content: center;
+    /* alinhamento vertical */
+    align-items: center;
+}
+
+.sec-center{
+    width: 60%;
+    height: 100%;
+    background-color: rgb(103, 103, 238);
+    display: flex;
+    /* alinhar na horizontal */
+    justify-content: center;
+    /* alinhamento vertical */
+    align-items: center;
+}
+
+.sec-right{
+    width: 20%;
+    height: 100%;
+    background-color: rgb(131, 157, 237);
+    display: flex;
+    /* alinhar na horizontal */
+    justify-content: center;
+    /* alinhamento vertical */
+    align-items: center;
+}
+
